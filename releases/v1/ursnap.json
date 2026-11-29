@@ -2,8 +2,44 @@
   "format": "ur-releases",
   "formatVersion": 1,
   "app": "ursnap",
-  "latest": "0.6.9",
+  "latest": "0.6.10",
   "releases": [
+    {
+      "version": "0.6.10",
+      "date": "2026-11-29",
+      "channel": "preview",
+      "published": true,
+      "notes": "Windows와 macOS가 같은 번호 0.6.10입니다. 고친 것은 Windows판에 있고, macOS판은 기능이 0.6.8과 같습니다.\n\n### 고침\n- (Windows) 화면 녹화를 시작하면 녹화 영역을 알리는 파란 테두리가 고른 영역보다 작게 보이던 문제를 고쳤어요. 배율이 서로 다른 모니터를 함께 쓸 때 생겼어요. 녹화되는 영역은 원래부터 고른 대로였고, 이제 테두리도 고른 영역에 맞아요.",
+      "files": [
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "UrSnap-0.6.10-mac-universal.dmg",
+          "size": 27876727,
+          "sha256": "beeac25cc64f76cd33aeb151c2eb9a6f921e6a70425d778a65c6f99abe317240",
+          "url": "https://github.com/urstory/ur-releases/releases/download/ursnap-v0.6.10/UrSnap-0.6.10-mac-universal.dmg"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "setup",
+          "name": "UrSnap-0.6.10-win-x64-setup.exe",
+          "size": 100924068,
+          "sha256": "eede7c04ab48a816a1b34ff0126e6d446501bf040d1b4625384152511f4ec423",
+          "url": "https://github.com/urstory/ur-releases/releases/download/ursnap-v0.6.10/UrSnap-0.6.10-win-x64-setup.exe"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "portable",
+          "name": "UrSnap-0.6.10-win-x64-portable.zip",
+          "size": 137498939,
+          "sha256": "eeb6a330ec747e2e35cc2d789572afafde3e06c3a0ae7a6d66db2dfc3d4552ac",
+          "url": "https://github.com/urstory/ur-releases/releases/download/ursnap-v0.6.10/UrSnap-0.6.10-win-x64-portable.zip"
+        }
+      ]
+    },
     {
       "version": "0.6.9",
       "date": "2026-11-27",
