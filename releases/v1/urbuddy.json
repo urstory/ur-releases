@@ -2,8 +2,53 @@
   "format": "ur-releases",
   "formatVersion": 1,
   "app": "urbuddy",
-  "latest": "0.2.4",
+  "latest": "0.2.5",
   "releases": [
+    {
+      "version": "0.2.5",
+      "date": "2026-11-29",
+      "channel": "preview",
+      "published": true,
+      "notes": "### 바뀜\n\n- **메뉴 막대·알림 영역 메뉴를 줄였어요(Mac·Windows)**: 맥은 열네 줄, Windows는 스무 줄 넘던 메뉴가 평소 다섯 줄(UrBuddy 열기 · 깨어 있기 · 깨어 있기 시간 · 설정… · 종료)이 됐어요. Windows는 \"클립보드 기록 15분 멈추기\"도 그대로 있어요. 파일 찾기·앱 목록·테마 전환·AI 점검 같은 런처 명령은 런처(`Alt+Space` → `Ctrl+K`)에서 쓰세요. 업데이트 알림과 \"깨어 있는 중\" 줄은 그때만 보여요. 메뉴에서 뺀 항목은 다른 자리에 있어요.\n  - Claude 연결(MCP 연결·끊기)과 \"AI·자동화로 쓰기\": 설정 › ur 도구의 [AI·자동화로 쓰기] 창, 런처에서 \"MCP\"로 찾기.\n  - 단축키 안내: 런처에서 `⌘/`(Windows `Ctrl+/`).\n  - 의견 보내기·로그 폴더 열기: 맥은 설정 › 일반, Windows는 설정 › 정보(의견 보내기는 설정 › 의견과 문제 보고에도 있어요).",
+      "files": [
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "UrBuddy-0.2.5-mac-universal.dmg",
+          "size": 38977203,
+          "sha256": "ec90dae2ad6868b90e72f5fae39eab4fefb340c5b2f78c12e10508d7b6c78980",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.5/UrBuddy-0.2.5-mac-universal.dmg"
+        },
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "zip",
+          "name": "UrBuddy-0.2.5-mac-universal.zip",
+          "size": 35865585,
+          "sha256": "0533b8e201ac8aaed3dbd428811dde8451788d1c089b4ca891b230923c07eec4",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.5/UrBuddy-0.2.5-mac-universal.zip"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "setup",
+          "name": "UrBuddy-0.2.5-win-x64-setup.exe",
+          "size": 86632822,
+          "sha256": "f2fe25125607fa7fd4b9d3bb5ebdd5c2eeba288b4a3fd92b86e261b340c27377",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.5/UrBuddy-0.2.5-win-x64-setup.exe"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "portable",
+          "name": "UrBuddy-0.2.5-win-x64-portable.zip",
+          "size": 126925968,
+          "sha256": "eb2c496025d06ae810bde234420ccd79f60908157f6fedb8c72bddba15faeeb6",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.5/UrBuddy-0.2.5-win-x64-portable.zip"
+        }
+      ]
+    },
     {
       "version": "0.2.4",
       "date": "2026-11-27",
