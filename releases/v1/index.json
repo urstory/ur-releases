@@ -13,8 +13,8 @@
       "manifest": "releases/v1/urbuddy.json"
     },
     "urcat": {
-      "latest": "0.6.0",
-      "date": "2026-11-28",
+      "latest": "0.6.1",
+      "date": "2026-11-29",
       "channel": "stable",
       "published": true,
       "platforms": [

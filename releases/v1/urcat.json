@@ -2,8 +2,44 @@
   "format": "ur-releases",
   "formatVersion": 1,
   "app": "urcat",
-  "latest": "0.6.0",
+  "latest": "0.6.1",
   "releases": [
+    {
+      "version": "0.6.1",
+      "date": "2026-11-29",
+      "channel": "stable",
+      "published": true,
+      "notes": "Windows·맥 같은 버전이에요.\n\n### 바뀜\n\n- 라스와 봄봄이의 걸음 폭을 그림에서 잰 값으로 맞췄어요. 앞으로 가는 빠르기는 그대로이고, 다리 움직임만 달라져요. 라스는 걸을 때 다리를 조금 더 자주 움직이고, 달릴 때는 다리를 더 천천히 움직여요. 봄봄이는 걸을 때 다리를 더 천천히 움직여요.",
+      "files": [
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "UrCat-0.6.1-mac-universal.dmg",
+          "size": 49052226,
+          "sha256": "0f60eb0d4894ab11f6ed838eb61bec206aecba11ab24900defe7298964eb06bf",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urcat-v0.6.1/UrCat-0.6.1-mac-universal.dmg"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "setup",
+          "name": "UrCat-0.6.1-win-x64-setup.exe",
+          "size": 90254031,
+          "sha256": "7ee8cbcadd686458d097fb422ac1491e668f8bb6c767babab907e3198b1db1d1",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urcat-v0.6.1/UrCat-0.6.1-win-x64-setup.exe"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "portable",
+          "name": "UrCat-0.6.1-win-x64-portable.zip",
+          "size": 112048308,
+          "sha256": "d7a2a98a06bcdf562305e421f2ed365f661b1d59830a4eeee6718e818abffefe",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urcat-v0.6.1/UrCat-0.6.1-win-x64-portable.zip"
+        }
+      ]
+    },
     {
       "version": "0.6.0",
       "date": "2026-11-28",
