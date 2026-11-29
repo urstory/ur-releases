@@ -36,8 +36,8 @@
       "manifest": "releases/v1/ursnap.json"
     },
     "urzip": {
-      "latest": "0.1.7",
-      "date": "2026-11-27",
+      "latest": "0.2.0",
+      "date": "2026-11-30",
       "channel": "preview",
       "published": true,
       "platforms": [
