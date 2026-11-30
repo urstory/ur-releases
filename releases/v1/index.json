@@ -41,7 +41,8 @@
       "channel": "preview",
       "published": true,
       "platforms": [
-        "mac"
+        "mac",
+        "win"
       ],
       "manifest": "releases/v1/urzip.json"
     }
