@@ -2,8 +2,35 @@
   "format": "ur-releases",
   "formatVersion": 1,
   "app": "urbuddy",
-  "latest": "0.2.5",
+  "latest": "0.2.6",
   "releases": [
+    {
+      "version": "0.2.6",
+      "date": "2026-12-02",
+      "channel": "preview",
+      "published": true,
+      "notes": "Mac 앱을 새로 빌드했어요. 기능은 0.2.5와 같아요.\n\n### 바뀜\n\n- **Mac 앱 다시 빌드(Mac만)**: 쓰는 법과 기능은 0.2.5와 같아요. Windows는 0.2.5 그대로예요.",
+      "files": [
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "UrBuddy-0.2.6-mac-universal.dmg",
+          "size": 38977356,
+          "sha256": "2e3534069d08419a91e60304dbbcf2a0fd125abf18517ed3f8edf8e844aa8bd8",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.6/UrBuddy-0.2.6-mac-universal.dmg"
+        },
+        {
+          "os": "mac",
+          "arch": "universal",
+          "kind": "zip",
+          "name": "UrBuddy-0.2.6-mac-universal.zip",
+          "size": 35865685,
+          "sha256": "6457005721410ebbdb649c7cce50faef1ab930bc1cf30c8063d485a5e133251c",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urbuddy-v0.2.6/UrBuddy-0.2.6-mac-universal.zip"
+        }
+      ]
+    },
     {
       "version": "0.2.5",
       "date": "2026-11-29",
