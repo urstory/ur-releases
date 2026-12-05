@@ -2,8 +2,35 @@
   "format": "ur-releases",
   "formatVersion": 1,
   "app": "urcat",
-  "latest": "0.6.1",
+  "latest": "0.6.2",
   "releases": [
+    {
+      "version": "0.6.2",
+      "date": "2026-12-05",
+      "channel": "preview",
+      "published": true,
+      "notes": "Windows만 새로 냈어요. 맥은 0.6.1 그대로예요.\n\n### 고침\n\n- Windows 10에서 urCat이 켜지지 않던 문제를 고쳤어요. 업데이트가 덜 된 Windows 10에서는 설치는 되는데 동물이 나오지 않았어요. 0.6.1이 켜지지 않았다면 0.6.2를 내려받아 다시 설치해 주세요.",
+      "files": [
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "setup",
+          "name": "UrCat-0.6.2-win-x64-setup.exe",
+          "size": 90270686,
+          "sha256": "9035b7859d809d7a588550058ec08a65630ca0c7d2e4cd8c2045a7363a60e85d",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urcat-v0.6.2/UrCat-0.6.2-win-x64-setup.exe"
+        },
+        {
+          "os": "win",
+          "arch": "x64",
+          "kind": "portable",
+          "name": "UrCat-0.6.2-win-x64-portable.zip",
+          "size": 112066737,
+          "sha256": "3d04cc74259e1b353272c8809385e7a5ca35ab07cd2dd2f08e7ef20174af67ce",
+          "url": "https://github.com/urstory/ur-releases/releases/download/urcat-v0.6.2/UrCat-0.6.2-win-x64-portable.zip"
+        }
+      ]
+    },
     {
       "version": "0.6.1",
       "date": "2026-11-29",
